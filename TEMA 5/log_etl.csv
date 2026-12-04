@@ -1,0 +1,8 @@
+hora,paso,filas
+2026-12-03 19:19:42.023409,extraer dbo.caso_eq,921941
+2026-12-03 19:19:42.131075,transformar (sexo y grupo etario),921941
+2026-12-03 19:19:43.254132,cargar dw.dim_tiempo,1358
+2026-12-03 19:19:43.285992,cargar dw.dim_ubicacion,1391
+2026-12-03 19:19:43.289011,cargar dw.dim_enfermedad,15
+2026-12-03 19:19:43.291687,cargar dw.dim_demografia,12
+2026-12-03 19:19:53.744315,cargar dw.fact_casos,447714
