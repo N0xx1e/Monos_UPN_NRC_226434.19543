@@ -1,8 +1,0 @@
-hora,paso,filas
-2026-12-02 21:57:53.067979,extraer dbo.caso_eq,921941
-2026-12-02 21:57:53.175383,transformar (sexo y grupo etario),921941
-2026-12-02 21:57:54.479683,cargar dw.dim_tiempo,1358
-2026-12-02 21:57:54.714151,cargar dw.dim_ubicacion,1391
-2026-12-02 21:57:54.718946,cargar dw.dim_enfermedad,15
-2026-12-02 21:57:54.722964,cargar dw.dim_demografia,12
-2026-12-02 21:58:05.958354,cargar dw.fact_casos,447714
